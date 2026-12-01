@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f8fc" />
+  <title>蔡易辰 Yi-Chen Cai｜UX Designer · 專案管理 PM · 課程與體驗設計</title>
+
+  <!-- SEO 基礎與社群分享 Meta -->
+  <meta
+    name="description"
+    content="蔡易辰（Yi-Chen Cai）個人網站：擁有 5 年以上程式教育、1 年以上國小程式專案與課程開發正職經驗，並具備 UI/UX 設計、海報排版、民宿設計換宿與專案管理（PM）實戰，積極尋找 UX Designer、PM 與教育／NPO 幕後團隊機會。"
+  />
+  <meta
+    name="keywords"
+    content="蔡易辰, Yi-Chen Cai, UX Designer, 使用者經驗設計, 專案管理, PM, 程式教育, Micro:bit, Python, 教育NPO, UI/UX, Mermaid, VibeCoding"
+  />
+  <meta name="author" content="蔡易辰 Yi-Chen Cai" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:title" content="蔡易辰 Yi-Chen Cai｜UX Designer · 專案管理 PM · 課程與體驗設計" />
+  <meta
+    property="og:description"
+    content="把複雜或抽象的內容，拆解成使用者容易理解、操作順暢且有溫度的體驗。歡迎瀏覽作品集與交流 UX / PM / 教育 NPO 機會。"
+  />
+  <meta property="og:image" content="https://duk.tw/4WXJdi.png" />
+
+  <!-- GEO / AEO 結構化資料（JSON-LD：Person + ProfilePage + FAQPage） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#person-yichen-cai",
+        "name": "蔡易辰",
+        "alternateName": "Yi-Chen Cai",
+        "description": "從程式教育與課程產品開發跨界走向使用者經驗設計（UX Designer）與專案管理（PM）的實踐者，擅長把複雜或抽象的內容拆解成容易理解、操作順暢且有溫度的體驗。",
+        "image": "https://duk.tw/4WXJdi.png",
+        "url": "https://canva.link/esiwkl9i1di66ah",
+        "jobTitle": [
+          "UX Designer",
+          "專案管理（PM）",
+          "課程與體驗設計師"
+        ],
+        "knowsAbout": [
+          "使用者經驗設計（UX）",
+          "UI 介面與資訊架構規劃",
+          "專案管理（PM）",
+          "Micro:bit 教案與專案開發",
+          "Python（Turtle、Tkinter）",
+          "Mermaid 流程圖",
+          "VibeCoding",
+          "AI 協作工作流",
+          "平面與海報設計"
+        ],
+        "sameAs": [
+          "https://canva.link/esiwkl9i1di66ah",
+          "https://www.facebook.com/cai.yi.chen.407405/",
+          "https://www.instagram.com/cai.yichen/",
+          "https://www.linkedin.com/in/yi-chen-cai/"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "#profile-page",
+        "name": "蔡易辰個人履歷與作品集介紹",
+        "mainEntity": {
+          "@id": "#person-yichen-cai"
+        },
+        "inLanguage": "zh-Hant"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faq-section",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "蔡易辰目前尋找哪類職涯機會與合作夥伴？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "目前正積極尋找「使用者經驗設計師（UX Designer）」、「專案管理（PM）」以及「教育／非營利組織（NPO）幕後團隊」等相關職涯機會與合作夥伴。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "蔡易辰在課程開發與體驗設計有哪些代表實戰？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "累積 5 年以上程式教育經驗與 1 年以上國小程式專案及課程開發正職經歷，涵蓋 Micro:bit 教案與模組化營隊、Python（Turtle、Tkinter）成果發表、NFC 互動畫框親子展演、AI 心理測驗與 VibeCoding 實作、大學專題 App UI/UX、一個月民宿設計換宿動線與指南，以及球隊與球館海報設計。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "蔡易辰的協作與專案推進風格為何？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "具備典型的 J 人特質，重視條理、邏輯與按部就班的規劃，熟悉需求梳理、架構藍圖、物料產出到測試迭代的專案節奏，能理解程式與前端邏輯並與團隊順暢溝通。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       色彩計畫：淡藍色系 × 淡粉色系 × 溫潤藝術策展感
+       支援淺色（預設）與深色雙模式切換
+       ========================================================= */
+    :root {
+      --bg-page: #f5f8fc;
+      --bg-page-grad-blue: rgba(166, 204, 238, 0.34);
+      --bg-page-grad-pink: rgba(244, 188, 212, 0.32);
+      --bg-surface: rgba(255, 255, 255, 0.86);
+      --bg-surface-solid: #ffffff;
+      --bg-surface-alt: #faf7fb;
+      --bg-soft-blue: #eaf2fb;
+      --bg-soft-pink: #fceef4;
+
+      --text-primary: #223042;
+      --text-secondary: #485b73;
+      --text-muted: #6c7f96;
+
+      --accent-blue: #6a9ed4;
+      --accent-blue-deep: #3d6f9e;
+      --accent-pink: #df8fb2;
+      --accent-pink-deep: #b45d84;
+      --accent-gradient: linear-gradient(125deg, #6a9ed4 0%, #9ab4dc 50%, #df8fb2 100%);
+
+      --border-color: rgba(106, 158, 212, 0.24);
+      --border-pink: rgba(223, 143, 178, 0.34);
+
+      --shadow-sm: 0 6px 20px rgba(61, 111, 158, 0.07);
+      --shadow-md: 0 14px 36px rgba(61, 111, 158, 0.10);
+      --shadow-lg: 0 24px 56px rgba(42, 65, 92, 0.22);
+      --focus-ring: 0 0 0 3px rgba(106, 158, 212, 0.32);
+
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --radius-xl: 28px;
+      --radius-pill: 999px;
+
+      --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: "Noto Serif TC", "Songti TC", Georgia, serif;
+      --transition: 0.24s ease;
+    }
+
+    html[data-theme="dark"] {
+      --bg-page: #141b24;
+      --bg-page-grad-blue: rgba(88, 142, 198, 0.18);
+      --bg-page-grad-pink: rgba(214, 126, 166, 0.16);
+      --bg-surface: rgba(26, 35, 47, 0.88);
+      --bg-surface-solid: #1c2633;
+      --bg-surface-alt: #232838;
+      --bg-soft-blue: rgba(106, 158, 212, 0.15);
+      --bg-soft-pink: rgba(223, 143, 178, 0.15);
+
+      --text-primary: #eef3f9;
+      --text-secondary: #c4d1e0;
+      --text-muted: #93a5bc;
+
+      --accent-blue: #86b6e6;
+      --accent-blue-deep: #a9cdf2;
+      --accent-pink: #eba4c4;
+      --accent-pink-deep: #f5bfd7;
+      --accent-gradient: linear-gradient(125deg, #74a6d8 0%, #a8b7e0 52%, #e395b8 100%);
+
+      --border-color: rgba(134, 182, 230, 0.22);
+      --border-pink: rgba(235, 164, 196, 0.26);
+
+      --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.26);
+      --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.34);
+      --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.55);
+      --focus-ring: 0 0 0 3px rgba(134, 182, 230, 0.36);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.78;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(circle at 10% 8%, var(--bg-page-grad-blue) 0%, transparent 44%),
+        radial-gradient(circle at 90% 14%, var(--bg-page-grad-pink) 0%, transparent 46%),
+        radial-gradient(circle at 50% 92%, var(--bg-page-grad-blue) 0%, transparent 48%);
+      transition: background-color var(--transition), color var(--transition);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring);
+    }
+
+    /* =========================================================
+       頂部工具列：深淺色切換、背景音樂開關、右上角「與我聯繫」
+       ========================================================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      transition: background-color var(--transition), border-color var(--transition);
+    }
+
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0.7rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    @media (min-width: 640px) {
+      .topbar-inner {
+        padding: 0.75rem 1.5rem;
+      }
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      color: var(--text-primary);
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-gradient);
+      flex-shrink: 0;
+    }
+
+    .topbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      min-height: 40px;
+      padding: 0.45rem 0.85rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface-solid);
+      color: var(--text-primary);
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .tool-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent-blue);
+    }
+
+    .tool-btn[aria-pressed="true"] {
+      background: var(--bg-soft-pink);
+      border-color: var(--accent-pink);
+      color: var(--accent-pink-deep);
+    }
+
+    .topbar-contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      min-height: 40px;
+      padding: 0.48rem 1.05rem;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: var(--accent-gradient);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(106, 158, 212, 0.28);
+      transition: transform var(--transition), filter var(--transition), box-shadow var(--transition);
+    }
+
+    .topbar-contact-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+    }
+
+    /* =========================================================
+       主容器與區塊卡片
+       ========================================================= */
+    .page-container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .page-container {
+        padding: 2.25rem 1.5rem 4.5rem;
+        gap: 1.85rem;
+      }
+    }
+
+    .section-card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+      transition: background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    @media (min-width: 640px) {
+      .section-card {
+        padding: 2.1rem 2.25rem;
+      }
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-blue-deep);
+      background: var(--bg-soft-blue);
+      padding: 0.22rem 0.7rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 0.55rem;
+    }
+
+    .section-title {
+      margin: 0 0 1.15rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.32rem, 2.5vw, 1.72rem);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    /* =========================================================
+       Hero 自我介紹與 LOGO 形象照（完整保留不裁切）
+       ========================================================= */
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(140deg, var(--bg-soft-blue) 0%, var(--bg-surface-solid) 48%, var(--bg-soft-pink) 100%);
+      border: 1px solid var(--border-pink);
+      border-radius: var(--radius-xl);
+      padding: 1.75rem 1.35rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 768px) {
+      .hero-card {
+        padding: 2.4rem 2.5rem;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.65rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 2.25rem;
+      }
+    }
+
+    .role-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .role-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.28rem 0.78rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-color);
+      color: var(--accent-blue-deep);
+    }
+
+    .role-pill.pink {
+      border-color: var(--border-pink);
+      color: var(--accent-pink-deep);
+    }
+
+    .hero-title {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.8vw, 2.45rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .hero-lead {
+      margin: 0 0 0.9rem;
+      font-size: 1.02rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .hero-body {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+    }
+
+    .logo-showcase {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.15rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .logo-frame {
+      width: 100%;
+      min-height: 190px;
+      max-height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface-alt);
+      padding: 0.65rem;
+    }
+
+    .logo-frame img {
+      display: block;
+      max-width: 100%;
+      max-height: 230px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .logo-caption {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* =========================================================
+       核心價值與代表實戰卡片
+       ========================================================= */
+    .pillar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .pillar-item {
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--accent-blue);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.2rem;
+    }
+
+    .pillar-item:nth-child(2) {
+      border-left-color: var(--accent-pink);
+    }
+
+    .pillar-item:nth-child(3) {
+      border-left-color: #88a9d6;
+    }
+
+    @media (min-width: 640px) {
+      .pillar-item {
+        padding: 1.4rem 1.55rem;
+      }
+    }
+
+    .pillar-heading {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .bullet-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 1.1rem;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .bullet-list li::before {
+      content: "・";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent-pink-deep);
+      font-weight: 700;
+    }
+
+    /* =========================================================
+       專業技能與工具網格
+       ========================================================= */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .skill-box {
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.2rem;
+    }
+
+    .skill-box-title {
+      margin: 0 0 0.55rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent-blue-deep);
+    }
+
+    .skill-box:nth-child(2) .skill-box-title {
+      color: var(--accent-pink-deep);
+    }
+
+    .skill-box p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* =========================================================
+       AEO 常見問答區塊
+       ========================================================= */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface-solid);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 0.95rem 1.15rem;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      text-align: left;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .faq-sign {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-pink-deep);
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-sign {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 1.15rem 1rem;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      border-top: 1px dashed var(--border-color);
+    }
+
+    .faq-panel.is-open {
+      display: block;
+      padding-top: 0.85rem;
+    }
+
+    /* =========================================================
+       作品集與社群連結區塊
+       ========================================================= */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 820px) {
+      .contact-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.75rem;
+      }
+    }
+
+    .info-panel {
+      background: linear-gradient(155deg, var(--bg-soft-blue), var(--bg-soft-pink));
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .info-panel p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.25rem;
+      min-height: 44px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: var(--accent-gradient);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(106, 158, 212, 0.28);
+      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-2px);
+      filter: brightness(1.03);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.68rem 1.1rem;
+      min-height: 44px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface-solid);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform var(--transition), border-color var(--transition);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent-blue);
+    }
+
+    .social-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      padding-top: 0.35rem;
+    }
+
+    .social-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.5rem 0.92rem;
+      min-height: 40px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-color);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-blue-deep);
+      transition: transform var(--transition), border-color var(--transition), color var(--transition);
+    }
+
+    .social-chip:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent-pink);
+      color: var(--accent-pink-deep);
+    }
+
+    /* =========================================================
+       置中懸浮聯繫表單 Modal（畫面正中間彈出）
+       ========================================================= */
+    .contact-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background: rgba(19, 28, 38, 0.52);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.24s ease, visibility 0.24s ease;
+    }
+
+    .contact-modal-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .contact-form-box {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      max-height: calc(100vh - 2rem);
+      overflow-y: auto;
+      background: linear-gradient(165deg, var(--bg-surface-solid) 0%, var(--bg-surface-alt) 100%);
+      border: 1px solid var(--border-pink);
+      border-radius: var(--radius-xl);
+      padding: 1.65rem 1.5rem 1.5rem;
+      box-shadow: var(--shadow-lg), 0 0 0 1px rgba(255, 255, 255, 0.45) inset;
+      transform: translateY(14px) scale(0.97);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color var(--transition), border-color var(--transition);
+    }
+
+    @media (min-width: 640px) {
+      .contact-form-box {
+        padding: 1.9rem 2rem 1.85rem;
+      }
+    }
+
+    .contact-modal-backdrop.is-open .contact-form-box {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header-bar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .modal-close-btn {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface-solid);
+      color: var(--text-primary);
+      font-size: 1.15rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform var(--transition), border-color var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .modal-close-btn:hover {
+      transform: rotate(90deg);
+      border-color: var(--accent-pink);
+      background: var(--bg-soft-pink);
+      color: var(--accent-pink-deep);
+    }
+
+    .contact-form-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .contact-form-desc {
+      margin: 0 0 1.15rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.95rem;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+    }
+
+    .form-field-full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .form-hint {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 0.68rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .form-field input.is-invalid,
+    .form-field select.is-invalid,
+    .form-field textarea.is-invalid {
+      border-color: var(--accent-pink-deep);
+      background: var(--bg-soft-pink);
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--accent-blue);
+      box-shadow: var(--focus-ring);
+    }
+
+    .form-submit-row {
+      margin-top: 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .form-feedback {
+      margin-top: 0.9rem;
+      padding: 0.78rem 0.95rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      line-height: 1.6;
+      display: none;
+    }
+
+    .form-feedback.is-visible {
+      display: block;
+    }
+
+    .form-feedback.is-success {
+      background: var(--bg-soft-blue);
+      border: 1px solid var(--accent-blue);
+      color: var(--accent-blue-deep);
+    }
+
+    .form-feedback.is-error {
+      background: var(--bg-soft-pink);
+      border: 1px solid var(--accent-pink);
+      color: var(--accent-pink-deep);
+    }
+
+    /* =========================================================
+       頁尾與提示訊息橫幅
+       ========================================================= */
+    .site-footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .toast-banner {
+      position: fixed;
+      left: 50%;
+      bottom: 1.25rem;
+      z-index: 95;
+      transform: translate(-50%, 16px);
+      background: var(--text-primary);
+      color: var(--bg-surface-solid);
+      padding: 0.65rem 1.2rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.86rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      max-width: calc(100vw - 2rem);
+      text-align: center;
+    }
+
+    .toast-banner.is-show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 背景音樂元素 -->
+  <audio
+    id="bgMusic"
+    src="https://img.ai365.fans/artworks/39ba3968-6c5f-4eb0-84fc-b756e267fb40/up1ew2n5wmh.mp3"
+    loop
+    preload="none"
+  ></audio>
+
+  <!-- 頂部控制列 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>蔡易辰 Yi-Chen Cai</span>
+      </a>
+
+      <div class="topbar-controls">
+        <button
+          type="button"
+          id="themeToggleBtn"
+          class="tool-btn"
+          aria-pressed="false"
+          aria-label="切換深色或淺色配色"
+        >
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel">深色模式</span>
+        </button>
+
+        <button
+          type="button"
+          id="musicToggleBtn"
+          class="tool-btn"
+          aria-pressed="false"
+          aria-label="切換背景音樂播放狀態"
+        >
+          <span id="musicIcon" aria-hidden="true">🎵</span>
+          <span id="musicLabel">背景音樂：關</span>
+        </button>
+
+        <button
+          type="button"
+          id="topContactBtn"
+          class="topbar-contact-btn"
+        >
+          <span>與我聯繫</span>
+          <span aria-hidden="true">✦</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主內容區 -->
+  <main id="top" class="page-container">
+    <!-- Hero 自我介紹與 LOGO 形象照 -->
+    <section class="hero-card" aria-labelledby="heroHeading">
+      <div class="hero-grid">
+        <div>
+          <div class="role-pills">
+            <span class="role-pill">UX Designer</span>
+            <span class="role-pill pink">專案管理 PM</span>
+            <span class="role-pill">課程與體驗設計</span>
+          </div>
+
+          <h1 id="heroHeading" class="hero-title">我是蔡易辰！</h1>
+
+          <p class="hero-lead">
+            一位從程式教育與課程產品開發跨界走向「使用者經驗設計（UX Designer）」與「專案管理（PM）」的實踐者。
+          </p>
+
+          <p class="hero-body">
+            在職涯中，我累積了 5 年以上程式教育經驗，以及 1 年以上完整國小程式專案與課程開發正職經歷，並曾於大學專題完成應用程式的完整 UI/UX 設計，平時也持續進行球隊、球館宣傳海報設計與短期設計換宿實作。在規劃課程、設計介面與解決現場問題的過程中，我最擅長把複雜或抽象的內容，拆解成使用者容易理解、操作順暢且有溫度的體驗。
+          </p>
+        </div>
+
+        <div class="logo-showcase">
+          <div class="logo-frame">
+            <img
+              src="https://duk.tw/4WXJdi.png"
+              alt="蔡易辰 Yi-Chen Cai LOGO 形象照"
+              onerror="this.onerror=null;this.src='https://placehold.co/360x220/eaf2fb/3d6f9e?text=Yi-Chen+Cai+LOGO';"
+            />
+          </div>
+          <span class="logo-caption">蔡易辰 Yi-Chen Cai</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心價值與代表實戰 -->
+    <section id="highlightsSection" class="section-card" aria-labelledby="highlightsHeading">
+      <span class="section-eyebrow">CORE VALUE &amp; PRACTICE</span>
+      <h2 id="highlightsHeading" class="section-title">【核心價值與代表實戰】</h2>
+
+      <div class="pillar-list">
+        <article class="pillar-item">
+          <h3 class="pillar-heading">🔹 課程產品與專案全流程開發（核心正職經驗）</h3>
+          <ul class="bullet-list">
+            <li>
+              從 Micro:bit 教案撰寫與優化起步，進而獨立承擔「專案發想與製作 → 課程架構規劃 → 教案、學習單與料單產出 → 現場授課與回饋迭代」的完整流程，並兼顧模組化設計，支援單堂課與寒暑假營隊彈性使用。
+            </li>
+            <li>
+              規劃 Python（Turtle 繪圖、Tkinter 視窗遊戲）系列課程與成果發表，設計結合 NFC 互動畫框的親子展演體驗，以及融入 AI 心理測驗、Mermaid 流程圖與 VibeCoding 的實作課程，降低初學者與 AI 協作的認知門檻。
+            </li>
+          </ul>
+        </article>
+
+        <article class="pillar-item">
+          <h3 class="pillar-heading">🔹 使用者經驗、介面與視覺設計實戰</h3>
+          <ul class="bullet-list">
+            <li>
+              應用程式與體驗設計：大學專題曾完整規劃並製作應用程式的 UI/UX；在為期一個月的民宿設計換宿中，也從旅客視角切入，完成入住動線重組與 5 大圖文步驟指南（含視覺標記與英文版），並製作「食光匣」美食卡套與「臺南尋寶趣」尋寶地圖。
+            </li>
+            <li>
+              平面與社群視覺設計：具備球隊與球館宣傳海報設計經驗，熟悉透過版面層次與視覺重點傳遞活動資訊。
+            </li>
+          </ul>
+        </article>
+
+        <article class="pillar-item">
+          <h3 class="pillar-heading">🔹 條理規劃與跨領域協作（專案管理）</h3>
+          <ul class="bullet-list">
+            <li>
+              熟悉從需求梳理、架構藍圖、物料產出到測試迭代的專案推進節奏。
+            </li>
+            <li>
+              典型的 J 人特質，處事重視條理、邏輯與按部就班的規劃；面對新領域或許需要多一點時間消化，但憑藉高度的耐心、細心與持續學習的韌性，穩扎穩打完成每一項交付。
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 專業技能與工具 -->
+    <section id="skillsSection" class="section-card" aria-labelledby="skillsHeading">
+      <span class="section-eyebrow">SKILLS &amp; TOOLKIT</span>
+      <h2 id="skillsHeading" class="section-title">【專業技能與工具】</h2>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3 class="skill-box-title">・UX 與視覺設計</h3>
+          <p>資訊架構規劃、流程圖繪製（Mermaid）、UI/UX 概念與介面規劃、海報與平面排版、Illustrator、Canva</p>
+        </div>
+
+        <div class="skill-box">
+          <h3 class="skill-box-title">・程式與前端基礎</h3>
+          <p>Python（Turtle、Tkinter）、HTML、CSS、JavaScript、jQuery（能理解技術邏輯，與開發團隊順暢溝通）</p>
+        </div>
+
+        <div class="skill-box">
+          <h3 class="skill-box-title">・AI 協作與開發工作流</h3>
+          <p>Gemini（Canvas / Gem）、ChatGPT 工作模式、VibeCoding、VS Code、GitHub 靜態網站部署</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AEO 常見問答與職涯焦點 -->
+    <section id="faqSection" class="section-card" aria-labelledby="faqHeading">
+      <span class="section-eyebrow">QUICK ANSWERS · AEO</span>
+      <h2 id="faqHeading" class="section-title">常見問答與職涯方向</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>目前正在尋找哪類職涯機會與合作夥伴？</span>
+            <span class="faq-sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            目前正積極尋找「使用者經驗設計師（UX Designer）」、「專案管理（PM）」以及「教育／非營利組織（NPO）幕後團隊」等相關職涯機會與合作夥伴。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>為什麼能同時兼顧體驗設計、課程規劃與專案推進？</span>
+            <span class="faq-sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            過去在程式教育與課程產品全流程開發的實戰中，需要從使用者視角拆解抽象概念，並同步控管教案、物料、現場流程與回饋迭代，再加上 UI/UX 專題、民宿換宿動線設計與海報排版經驗，讓我能在「理解使用者」與「穩健落地執行」之間搭起橋樑。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>與工程或設計團隊協作時的優勢是什麼？</span>
+            <span class="faq-sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel">
+            具備 Python 與 HTML/CSS/JavaScript/jQuery 基礎，也能運用 Mermaid 流程圖與 AI 工作流（Gemini Canvas/Gem、ChatGPT、VibeCoding、VS Code、GitHub）快速梳理邏輯與原型，能清楚對齊需求並與不同背景成員順暢溝通。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品集與社群連結 -->
+    <section id="contactSection" class="section-card" aria-labelledby="contactHeading">
+      <span class="section-eyebrow">PORTFOLIO &amp; CONNECT</span>
+      <h2 id="contactHeading" class="section-title">【作品集與聯絡】</h2>
+
+      <div class="contact-layout">
+        <div class="info-panel">
+          <p>
+            歡迎瀏覽我的線上作品集，查看完整專案與設計紀錄：
+          </p>
+          <p>
+            目前正積極尋找「使用者經驗設計師（UX Designer）」、「專案管理（PM）」以及「教育／非營利組織（NPO）幕後團隊」等相關職涯機會與合作夥伴！
+          </p>
+
+          <div class="cta-row">
+            <a
+              href="https://canva.link/esiwkl9i1di66ah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              <span>👉 設計作品集</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <button type="button" id="openContactModalBtn" class="btn-secondary">
+              開啟聯繫表單視窗
+            </button>
+
+            <button type="button" id="copyPortfolioBtn" class="btn-secondary">
+              複製作品集連結
+            </button>
+          </div>
+        </div>
+
+        <div class="info-panel">
+          <p style="font-weight: 600; color: var(--text-primary);">
+            社群媒體與快速交流
+          </p>
+          <p>
+            也可以透過以下社群平台找到我，或直接點擊右上角「與我聯繫」開啟置中互動表單留下您的聯絡資訊。
+          </p>
+          <div class="social-links-row" aria-label="社群連結">
+            <a
+              href="https://www.facebook.com/cai.yi.chen.407405/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>Facebook</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.instagram.com/cai.yichen/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>Instagram</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/yi-chen-cai/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 置中懸浮聯繫表單 Modal -->
+  <div
+    id="contactModalBackdrop"
+    class="contact-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contactFormHeading"
+    aria-hidden="true"
+  >
+    <div id="contactFormBox" class="contact-form-box">
+      <div class="modal-header-bar">
+        <h3 id="contactFormHeading" class="contact-form-title">與我聯繫 · 留下聯繫方式</h3>
+        <button
+          type="button"
+          id="closeContactModalBtn"
+          class="modal-close-btn"
+          aria-label="關閉聯繫表單視窗"
+        >
+          ×
+        </button>
+      </div>
+      <p class="contact-form-desc">
+        請依指定格式填寫聯繫方式與交流內容（支援 Email、台灣手機或 Line ID），送出後將寫入 Google 試算表。
+      </p>
+
+      <form id="onlineContactForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="senderName">您的稱呼 *（2～30 字）</label>
+            <input
+              type="text"
+              id="senderName"
+              name="senderName"
+              placeholder="例如：林小姐 / 陳易辰"
+              maxlength="30"
+              required
+            />
+            <span class="form-hint">請填寫姓名或稱呼，避免僅輸入單一符號或數字</span>
+          </div>
+
+          <div class="form-field">
+            <label for="senderContact">聯繫方式（Email / 手機 / Line ID） *</label>
+            <input
+              type="text"
+              id="senderContact"
+              name="senderContact"
+              placeholder="例如：name@example.com 或 0912345678"
+              required
+            />
+            <span class="form-hint">若填寫 Email，須為完整信箱格式（如 user@domain.com）</span>
+          </div>
+
+          <div class="form-field">
+            <label for="inquiryTopic">交流主題</label>
+            <select id="inquiryTopic" name="inquiryTopic">
+              <option value="UX 設計師職涯機會">UX 設計師職涯機會</option>
+              <option value="專案管理（PM）職涯機會">專案管理（PM）職涯機會</option>
+              <option value="教育／NPO 幕後團隊或課程合作">教育／NPO 幕後團隊或課程合作</option>
+              <option value="視覺設計／作品集交流">視覺設計／作品集交流</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="senderOrg">單位／團隊名稱（選填，最多 60 字）</label>
+            <input
+              type="text"
+              id="senderOrg"
+              name="senderOrg"
+              placeholder="例如：某某設計工作室 / 教育基金會"
+              maxlength="60"
+            />
+          </div>
+
+          <div class="form-field form-field-full">
+            <label for="senderMessage">想聊的內容或合作細節 *（至少 8 個字）</label>
+            <textarea
+              id="senderMessage"
+              name="senderMessage"
+              rows="4"
+              placeholder="請簡述您的想法、職缺方向或希望聯繫的時間（至少 8 個字）..."
+              maxlength="1000"
+              required
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="form-submit-row">
+          <button type="submit" id="submitContactBtn" class="btn-primary">
+            送出聯繫資訊
+          </button>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">
+            送出後將寫入 Google 試算表並複製摘要留存
+          </span>
+        </div>
+
+        <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    © <span id="currentYear"></span> 蔡易辰 Yi-Chen Cai · 以淡藍與淡粉交織的溫柔策展版面呈現
+  </footer>
+
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const GAS_WEB_APP_URL =
+        "https://script.google.com/macros/s/AKfycbwbEb1ozexsl7ihcIHUXSmr8sgf4JTNGbtvlC5dsakTB4-FJJhrBQ3YglOLxGU-wPKU/exec";
+      const PORTFOLIO_URL = "https://canva.link/esiwkl9i1di66ah";
+
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById("themeToggleBtn");
+      const themeIcon = document.getElementById("themeIcon");
+      const themeLabel = document.getElementById("themeLabel");
+      const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+      const musicToggleBtn = document.getElementById("musicToggleBtn");
+      const musicIcon = document.getElementById("musicIcon");
+      const musicLabel = document.getElementById("musicLabel");
+      const bgMusic = document.getElementById("bgMusic");
+
+      const topContactBtn = document.getElementById("topContactBtn");
+      const openContactModalBtn = document.getElementById("openContactModalBtn");
+      const closeContactModalBtn = document.getElementById("closeContactModalBtn");
+      const contactModalBackdrop = document.getElementById("contactModalBackdrop");
+      const copyPortfolioBtn = document.getElementById("copyPortfolioBtn");
+      const onlineContactForm = document.getElementById("onlineContactForm");
+      const submitContactBtn = document.getElementById("submitContactBtn");
+      const formFeedback = document.getElementById("formFeedback");
+      const toastBanner = document.getElementById("toastBanner");
+      const currentYearEl = document.getElementById("currentYear");
+
+      let toastTimer = null;
+      let lastFocusedBeforeModal = null;
+
+      if (currentYearEl) {
+        currentYearEl.textContent = String(new Date().getFullYear());
+      }
+
+      /* 顯示提示訊息橫幅 */
+      function showToast(message) {
+        if (!toastBanner) return;
+        toastBanner.textContent = message;
+        toastBanner.classList.add("is-show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastBanner.classList.remove("is-show");
+        }, 2800);
+      }
+
+      /* 複製文字至剪貼簿（相容 iFrame 環境） */
+      function copyToClipboard(text) {
+        try {
+          const textarea = document.createElement("textarea");
+          textarea.value = text;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.opacity = "0";
+          document.body.appendChild(textarea);
+          textarea.select();
+          document.execCommand("copy");
+          document.body.removeChild(textarea);
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      /* 1. 深色 / 淺色配色切換 */
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        if (isDark) {
+          htmlEl.setAttribute("data-theme", "dark");
+        } else {
+          htmlEl.removeAttribute("data-theme");
+        }
+
+        if (themeToggleBtn) {
+          themeToggleBtn.setAttribute("aria-pressed", String(isDark));
+        }
+        if (themeIcon) {
+          themeIcon.textContent = isDark ? "☀️" : "🌙";
+        }
+        if (themeLabel) {
+          themeLabel.textContent = isDark ? "淺色模式" : "深色模式";
+        }
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute("content", isDark ? "#141b24" : "#f5f8fc");
+        }
+
+        try {
+          localStorage.setItem("yichen_preferred_theme", theme);
+        } catch (err) {
+          // 忽略儲存空間受限錯誤
+        }
+      }
+
+      let savedTheme = "light";
+      try {
+        savedTheme =
+          localStorage.getItem("yichen_preferred_theme") ||
+          (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+      } catch (err) {
+        savedTheme = "light";
+      }
+      applyTheme(savedTheme);
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener("click", function () {
+          const nextTheme = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          applyTheme(nextTheme);
+          showToast(nextTheme === "dark" ? "已切換為深色模式" : "已切換為淺色模式");
+        });
+      }
+
+      /* 2. 背景音樂開關 */
+      function syncMusicUI(isPlaying) {
+        if (musicToggleBtn) {
+          musicToggleBtn.setAttribute("aria-pressed", String(isPlaying));
+        }
+        if (musicIcon) {
+          musicIcon.textContent = isPlaying ? "🎶" : "🎵";
+        }
+        if (musicLabel) {
+          musicLabel.textContent = isPlaying ? "背景音樂：開" : "背景音樂：關";
+        }
+      }
+
+      if (musicToggleBtn && bgMusic) {
+        musicToggleBtn.addEventListener("click", function () {
+          if (bgMusic.paused) {
+            bgMusic
+              .play()
+              .then(function () {
+                syncMusicUI(true);
+                showToast("背景音樂已開啟");
+              })
+              .catch(function () {
+                syncMusicUI(false);
+                showToast("無法播放背景音樂，請再試一次");
+              });
+          } else {
+            bgMusic.pause();
+            syncMusicUI(false);
+            showToast("背景音樂已暫停");
+          }
+        });
+
+        bgMusic.addEventListener("pause", function () {
+          syncMusicUI(false);
+        });
+
+        bgMusic.addEventListener("play", function () {
+          syncMusicUI(true);
+        });
+      }
+
+      /* 3. 置中懸浮聯繫視窗開啟與關閉 */
+      function openContactModal() {
+        if (!contactModalBackdrop) return;
+        lastFocusedBeforeModal = document.activeElement;
+        contactModalBackdrop.classList.add("is-open");
+        contactModalBackdrop.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        setTimeout(function () {
+          const nameInput = document.getElementById("senderName");
+          if (nameInput) {
+            nameInput.focus({ preventScroll: true });
+          }
+        }, 120);
+      }
+
+      function closeContactModal() {
+        if (!contactModalBackdrop) return;
+        contactModalBackdrop.classList.remove("is-open");
+        contactModalBackdrop.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+
+        if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === "function") {
+          lastFocusedBeforeModal.focus({ preventScroll: true });
+        }
+      }
+
+      if (topContactBtn) {
+        topContactBtn.addEventListener("click", openContactModal);
+      }
+
+      if (openContactModalBtn) {
+        openContactModalBtn.addEventListener("click", openContactModal);
+      }
+
+      if (closeContactModalBtn) {
+        closeContactModalBtn.addEventListener("click", closeContactModal);
+      }
+
+      if (contactModalBackdrop) {
+        contactModalBackdrop.addEventListener("click", function (event) {
+          if (event.target === contactModalBackdrop) {
+            closeContactModal();
+          }
+        });
+      }
+
+      document.addEventListener("keydown", function (event) {
+        if (
+          event.key === "Escape" &&
+          contactModalBackdrop &&
+          contactModalBackdrop.classList.contains("is-open")
+        ) {
+          closeContactModal();
+        }
+      });
+
+      /* 4. 複製作品集連結 */
+      if (copyPortfolioBtn) {
+        copyPortfolioBtn.addEventListener("click", function () {
+          if (copyToClipboard(PORTFOLIO_URL)) {
+            showToast("已複製設計作品集連結");
+          } else {
+            showToast("請手動複製作品集網址：" + PORTFOLIO_URL);
+          }
+        });
+      }
+
+      /* 5. AEO 常見問答摺疊互動 */
+      const faqTriggers = document.querySelectorAll(".faq-trigger");
+      faqTriggers.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const expanded = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", String(!expanded));
+          const panel = btn.nextElementSibling;
+          if (panel) {
+            panel.classList.toggle("is-open", !expanded);
+          }
+        });
+      });
+
+      /* 6. 線上聯繫表單格式驗證與送出至 Google Apps Script */
+      function setFeedback(type, text) {
+        if (!formFeedback) return;
+        formFeedback.className = "form-feedback is-visible " + (type === "error" ? "is-error" : "is-success");
+        formFeedback.textContent = text;
+      }
+
+      function clearFeedback() {
+        if (!formFeedback) return;
+        formFeedback.className = "form-feedback";
+        formFeedback.textContent = "";
+      }
+
+      function markFieldInvalid(inputEl, isInvalid) {
+        if (!inputEl) return;
+        if (isInvalid) {
+          inputEl.classList.add("is-invalid");
+          inputEl.setAttribute("aria-invalid", "true");
+        } else {
+          inputEl.classList.remove("is-invalid");
+          inputEl.removeAttribute("aria-invalid");
+        }
+      }
+
+      /* 驗證聯繫方式：若含 @ 則嚴格檢查 Email 格式；否則檢查台灣手機或 Line ID 格式 */
+      function validateContactValue(rawContact) {
+        const value = rawContact.trim();
+        if (!value) {
+          return { valid: false, message: "請填寫您的聯繫方式（Email、台灣手機或 Line ID）。" };
+        }
+
+        if (value.indexOf("@") !== -1) {
+          const emailRegex = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
+          if (!emailRegex.test(value)) {
+            return {
+              valid: false,
+              message: "Email 格式不正確，請輸入有效的電子信箱（例如：name@example.com）。"
+            };
+          }
+          return { valid: true, message: "" };
+        }
+
+        const compactNoSpace = value.replace(/\s+/g, "");
+        const twMobileRegex = /^09\d{8}$/;
+        const lineIdRegex = /^[A-Za-z0-9._-]{3,30}$/;
+
+        if (twMobileRegex.test(compactNoSpace) || lineIdRegex.test(compactNoSpace)) {
+          return { valid: true, message: "" };
+        }
+
+        return {
+          valid: false,
+          message:
+            "聯繫方式格式不符：若填寫 Email 請輸入完整信箱（如 name@example.com），若填寫手機請輸入 10 碼台灣手機（09 開頭），或輸入 3～30 字元英文數字的 Line ID。"
+        };
+      }
+
+      function validateFormInputs(fields) {
+        const nameValue = fields.nameInput.value.trim();
+        const contactValue = fields.contactInput.value.trim();
+        const orgValue = fields.orgInput.value.trim();
+        const messageValue = fields.messageInput.value.trim();
+
+        markFieldInvalid(fields.nameInput, false);
+        markFieldInvalid(fields.contactInput, false);
+        markFieldInvalid(fields.orgInput, false);
+        markFieldInvalid(fields.messageInput, false);
+
+        const nameRegex = /^[\u4e00-\u9fffA-Za-z\s·．]{2,30}$/;
+        if (!nameValue || !nameRegex.test(nameValue)) {
+          markFieldInvalid(fields.nameInput, true);
+          fields.nameInput.focus();
+          return {
+            ok: false,
+            message: "稱呼格式有誤：請輸入 2～30 個中英文字元或常見稱呼（例如：林小姐、Yi-Chen）。"
+          };
+        }
+
+        const contactCheck = validateContactValue(contactValue);
+        if (!contactCheck.valid) {
+          markFieldInvalid(fields.contactInput, true);
+          fields.contactInput.focus();
+          return {
+            ok: false,
+            message: contactCheck.message
+          };
+        }
+
+        if (orgValue.length > 60) {
+          markFieldInvalid(fields.orgInput, true);
+          fields.orgInput.focus();
+          return {
+            ok: false,
+            message: "單位／團隊名稱長度不可超過 60 個字。"
+          };
+        }
+
+        if (messageValue.length < 8) {
+          markFieldInvalid(fields.messageInput, true);
+          fields.messageInput.focus();
+          return {
+            ok: false,
+            message: "交流內容至少需要填寫 8 個字，請補充您的想法或合作細節。"
+          };
+        }
+
+        return { ok: true };
+      }
+
+      if (onlineContactForm) {
+        const nameInput = document.getElementById("senderName");
+        const contactInput = document.getElementById("senderContact");
+        const topicInput = document.getElementById("inquiryTopic");
+        const orgInput = document.getElementById("senderOrg");
+        const messageInput = document.getElementById("senderMessage");
+
+        [nameInput, contactInput, orgInput, messageInput].forEach(function (el) {
+          if (!el) return;
+          el.addEventListener("input", function () {
+            markFieldInvalid(el, false);
+            clearFeedback();
+          });
+        });
+
+        if (contactInput) {
+          contactInput.addEventListener("blur", function () {
+            const trimmed = contactInput.value.trim();
+            if (!trimmed) return;
+            const check = validateContactValue(trimmed);
+            if (!check.valid) {
+              markFieldInvalid(contactInput, true);
+              setFeedback("error", check.message);
+            }
+          });
+        }
+
+        onlineContactForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          const checkResult = validateFormInputs({
+            nameInput: nameInput,
+            contactInput: contactInput,
+            orgInput: orgInput,
+            messageInput: messageInput
+          });
+
+          if (!checkResult.ok) {
+            setFeedback("error", checkResult.message);
+            showToast("請檢查表單輸入格式");
+            return;
+          }
+
+          const senderName = nameInput.value.trim();
+          const senderContact = contactInput.value.trim();
+          const inquiryTopic = topicInput ? topicInput.value.trim() : "其他";
+          const senderOrg = orgInput.value.trim();
+          const senderMessage = messageInput.value.trim();
+
+          if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL.indexOf("https://script.google.com/") !== 0) {
+            setFeedback("error", "尚未設定有效的 Google Apps Script 網址。");
+            return;
+          }
+
+          const payload = new URLSearchParams();
+          payload.append("senderName", senderName);
+          payload.append("senderContact", senderContact);
+          payload.append("inquiryTopic", inquiryTopic);
+          payload.append("senderOrg", senderOrg);
+          payload.append("senderMessage", senderMessage);
+          payload.append("sourcePage", window.location.href || "single-page-portfolio");
+
+          const summaryText =
+            "【聯繫摘要】稱呼：" +
+            senderName +
+            "｜聯繫方式：" +
+            senderContact +
+            "｜主題：" +
+            inquiryTopic +
+            (senderOrg ? "｜單位：" + senderOrg : "") +
+            "｜內容：" +
+            senderMessage;
+
+          if (submitContactBtn) {
+            submitContactBtn.disabled = true;
+            submitContactBtn.textContent = "傳送中...";
+          }
+
+          fetch(GAS_WEB_APP_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: {
+              "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: payload.toString()
+          })
+            .then(function () {
+              const copied = copyToClipboard(summaryText);
+              setFeedback(
+                "success",
+                "感謝您的聯繫！表單已送出至 Google 試算表" +
+                  (copied ? "，並已為您複製一份聯繫摘要至剪貼簿。" : "。")
+              );
+              showToast("聯繫資訊已送出");
+              onlineContactForm.reset();
+            })
+            .catch(function () {
+              copyToClipboard(summaryText);
+              setFeedback(
+                "error",
+                "網路連線發生異常，已為您複製聯繫摘要至剪貼簿，歡迎稍後再試或透過社群連結直接聯繫。"
+              );
+              showToast("送出時發生網路異常，已複製摘要");
+            })
+            .finally(function () {
+              if (submitContactBtn) {
+                submitContactBtn.disabled = false;
+                submitContactBtn.textContent = "送出聯繫資訊";
+              }
+            });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
